@@ -1,0 +1,29 @@
+body{
+  background:#020617;
+  color:white;
+  font-family:Arial;
+  text-align:center;
+}
+
+#coin{
+  font-size:100px;
+  margin:20px;
+  cursor:pointer;
+  transition:transform .1s;
+}
+
+#coin:active{
+  transform:scale(.9);
+}
+
+.btns button{
+  margin:5px;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+#list{
+  margin-top:20px;
+}
